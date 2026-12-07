@@ -7,4 +7,4 @@
 - Sorted results by posted_on, newest first.
 - Exposed search through FastAPI GET /jobs.
 - Added search tests; all 9 tests pass locally.
-- Chose backend track; skipped frontend and public deployment.
+- Chose backend track; skipped building a separate frontend.
