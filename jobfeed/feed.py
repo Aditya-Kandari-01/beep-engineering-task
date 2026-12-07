@@ -31,9 +31,12 @@ def is_fresher(job):
 
 def dedupe(jobs):
     """Remove the same post listed twice (same company + title + city)."""
+    # the problem is of case-sensitivity in the company,title and city thus it is treating it as different fields
     seen, out = set(), []
     for j in jobs:
-        k = (j["company"], j["title"], j["city"])
+        k = (j["company"].strip().lower()
+             ,j["title"].strip().lower()
+             , j["city"].strip().lower())
         if k not in seen:
             seen.add(k)
             out.append(j)
